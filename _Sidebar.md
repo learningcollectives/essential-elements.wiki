@@ -1,2 +1,2 @@
 * [Purpose](https://github.com/learningcollectives/essential-elements/wiki/Purpose)
-* Coaching
+* [Coaching](https://github.com/learningcollectives/essential-elements/wiki/Coaching)
